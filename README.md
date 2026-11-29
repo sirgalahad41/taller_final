@@ -55,7 +55,7 @@ El proyecto está organizado por responsabilidades. La capa `data` contiene el a
 ### Estructura del código fuente
 
 ```text
-app/src/main/java/com/tunombre/holocron/
+app/src/main/java/com/carlosgiraldomejia/holocron/
 │
 ├── HolocronApp.kt
 ├── MainActivity.kt
